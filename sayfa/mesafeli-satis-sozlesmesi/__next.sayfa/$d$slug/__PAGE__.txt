@@ -1,0 +1,15 @@
+1:"$Sreact.fragment"
+3:I[97367,["/noname/_next/static/chunks/1zxe9l68zjc-v.js","/noname/_next/static/chunks/14mrh2-p_w84d.js","/noname/_next/static/chunks/3h2wwy-krbeqo.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+2:T50e,
+<h2>1. Taraflar</h2>
+<p>İşbu sözleşme, satıcı sıfatıyla firmamız ile alıcı sıfatıyla sipariş veren müşteri arasında, aşağıda belirtilen hüküm ve şartlar çerçevesinde elektronik ortamda kurulmuştur.</p>
+<h2>2. Konu</h2>
+<p>İşbu sözleşmenin konusu, alıcının satıcıya ait internet sitesi üzerinden elektronik ortamda sipariş verdiği ürünlerin satışı ve teslimi ile ilgili olarak 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği hükümleri gereğince tarafların hak ve yükümlülüklerinin belirlenmesidir.</p>
+<h2>3. Ürün ve Teslimat</h2>
+<p>Sipariş edilen ürünlerin cinsi, miktarı ve satış bedeli sipariş özetinde belirtildiği gibidir. Ürünler, ödemenin onaylanmasını takiben anlaşmalı kargo firması aracılığıyla alıcının bildirdiği adrese teslim edilir.</p>
+<h2>4. Cayma Hakkı</h2>
+<p>Alıcı, ürünün tesliminden itibaren 14 (on dört) gün içinde herhangi bir gerekçe göstermeksizin cayma hakkını kullanabilir. Cayma hakkının kullanılması için bu süre içinde satıcıya yazılı bildirimde bulunulması şarttır.</p>
+<h2>5. Uyuşmazlık</h2>
+<p>İşbu sözleşmeden doğan uyuşmazlıklarda Tüketici Hakem Heyetleri ile Tüketici Mahkemeleri yetkilidir.</p>0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-10","children":[["$","h1",null,{"className":"mb-6 text-2xl font-extrabold text-foreground","children":"Mesafeli Satış Sözleşmesi"}],["$","div",null,{"className":"prose prose-sm max-w-none text-sm leading-relaxed text-muted [&_h2]:mt-6 [&_h2]:text-base [&_h2]:font-bold [&_h2]:text-foreground [&_p]:mb-3","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"LhxH2lVcAMPEUltD-5mIe"}
+5:null

@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:I[22016,["/noname/_next/static/chunks/1zxe9l68zjc-v.js","/noname/_next/static/chunks/14mrh2-p_w84d.js","/noname/_next/static/chunks/3h2wwy-krbeqo.js","/noname/_next/static/chunks/28j00bugs_e8v.js"],""]
+3:I[5500,["/noname/_next/static/chunks/1zxe9l68zjc-v.js","/noname/_next/static/chunks/14mrh2-p_w84d.js","/noname/_next/static/chunks/3h2wwy-krbeqo.js","/noname/_next/static/chunks/28j00bugs_e8v.js"],"Image"]
+4:I[93385,["/noname/_next/static/chunks/1zxe9l68zjc-v.js","/noname/_next/static/chunks/14mrh2-p_w84d.js","/noname/_next/static/chunks/3h2wwy-krbeqo.js","/noname/_next/static/chunks/28j00bugs_e8v.js"],"default"]
+9:I[97367,["/noname/_next/static/chunks/1zxe9l68zjc-v.js","/noname/_next/static/chunks/14mrh2-p_w84d.js","/noname/_next/static/chunks/3h2wwy-krbeqo.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+5:Teac,<div class="product-detail"><span><span><span><b>DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 2</b></span><br></span><br></span>
+<div><span>Titanyum Civatalar: Yüksek Performans İçin Mükemmel Seçim</span></div>
+<div><span>Titanyum Civata Nedir?</span></div>
+<div><span>Titanyum civatalar, titanyum alaşımlarından üretilen yüksek mukavemetli ve hafif bağlantı elemanlarıdır. Titanyum, doğada bulunan en dayanıklı ve korozyona dirençli metallerden biridir, bu yüzden bu malzemeden yapılan civatalar, çeşitli endüstrilerde yoğun olarak kullanılmaktadır.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Titanyum Civataların Özellikleri</span></div>
+<div><span>1. Yüksek Mukavemet ve Hafiflik</span></div>
+<div><span>Titanyum civatalar, yüksek mukavemet-ağırlık oranına sahiptir. Bu, onları özellikle havacılık, otomotiv ve spor ekipmanları gibi ağırlığın kritik olduğu alanlarda ideal kılar.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>2. Korozyon Direnci</span></div>
+<div><span>Titanyum, deniz suyu ve kimyasallara karşı mükemmel direnç gösterir. Bu özellik, denizcilik ve kimya endüstrisinde titanyum civataların tercih edilme nedenlerinden biridir.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>3. Isıl Dayanıklılık</span></div>
+<div><span>Yüksek sıcaklıklara dayanabilen titanyum civatalar, yüksek sıcaklık uygulamalarında güvenle kullanılabilir.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>4. Biyouyumluluk</span></div>
+<div><span>Titanyumun biyouyumlu olması, onu tıbbi implantlar ve cerrahi aletler için ideal kılar. Vücut dokularıyla uyumlu olan titanyum, alerjik reaksiyonlara neden olmaz.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Titanyum Civataların Kullanım Alanları</span></div>
+<div><span>Havacılık ve Uzay</span></div>
+<div><span>Titanyum civatalar, uçak ve uzay aracı yapılarında, hafif ve dayanıklı bağlantı elemanları olarak kullanılır. Yüksek mukavemet ve düşük ağırlık, yakıt verimliliğini artırır ve performansı iyileştirir.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Otomotiv</span></div>
+<div><span>Performans ve yarış arabalarında titanyum civatalar, ağırlığı azaltmak ve performansı artırmak amacıyla tercih edilir. Yüksek mukavemetleri sayesinde güvenliği de sağlar.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Tıp</span></div>
+<div><span>Ortopedik implantlar, diş implantları ve cerrahi aletler gibi tıbbi uygulamalarda titanyum civatalar kullanılır. Biyouyumluluğu sayesinde vücutla uyumlu çalışır ve uzun ömürlüdür.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Denizcilik</span></div>
+<div><span>Gemi ve denizaltı yapılarında, deniz suyuna karşı yüksek direnç gerektiren bağlantı elemanları olarak titanyum civatalar kullanılır. Korozyon direnci, bu alandaki dayanıklılığı artırır.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Spor Ekipmanları</span></div>
+<div><span>Bisikletler, golf sopaları ve diğer spor ekipmanlarında titanyum civatalar, ağırlık tasarrufu ve dayanıklılık sağlamak için kullanılır. Bu, sporcuların performansını artırır ve ekipmanların ömrünü uzatır.</span></div>
+<div><span>&nbsp;</span></div>
+<div><span>Titanyum Civataların Avantajları&nbsp;</span></div>
+<div><span>Hafiflik ve Yüksek Mukavemet: Ağırlık azaltırken dayanıklılığı korur.</span></div>
+<div><span>Yüksek Korozyon Direnci: Zorlu ortamlarda uzun ömür sağlar.</span></div>
+<div><span>Biyouyumluluk: Tıbbi uygulamalarda güvenle kullanılabilir.</span></div>
+<div><span>Isıl Dayanıklılık: Yüksek sıcaklıklarda performans kaybı yaşamaz.</span></div></div>0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto max-w-7xl px-4 py-6","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 2\",\"sku\":\"INX-00767\",\"image\":\"/images/products/din-6923-titanium-flansli-somun-grade-5-1.webp\",\"category\":\"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 5\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Anasayfa\",\"item\":\"/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"TİTANYUM ÜRÜNLERİMİZ\",\"item\":\"/kategori/titanyum-urunlerimiz\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 5\",\"item\":\"/kategori/din-6923-titanyum-flansli-somun-grade-5\"}]}"}}],["$","nav",null,{"className":"mb-4 flex flex-wrap items-center gap-1.5 text-xs text-muted","children":[["$","$L2",null,{"href":"/","className":"hover:text-accent","children":"Anasayfa"}],[["$","span",null,{"children":"/"}],["$","$L2",null,{"href":"/kategori/titanyum-urunlerimiz","className":"hover:text-accent","children":"TİTANYUM ÜRÜNLERİMİZ"}]],["$","span",null,{"children":"/"}],["$","$L2",null,{"href":"/kategori/din-6923-titanyum-flansli-somun-grade-5","className":"hover:text-accent","children":"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 5"}],["$","span",null,{"children":"/"}],["$","span",null,{"className":"font-semibold text-foreground","children":"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 2"}]]}],["$","div",null,{"className":"grid gap-8 lg:grid-cols-2","children":[["$","div",null,{"className":"relative flex aspect-square items-center justify-center rounded-2xl border border-border bg-surface","children":["$","$L3",null,{"src":"/images/products/din-6923-titanium-flansli-somun-grade-5-1.webp","alt":"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 2","fill":true,"sizes":"(max-width: 1024px) 100vw, 50vw","priority":true,"className":"object-contain p-8 dark:mix-blend-lighten"}]}],["$","div",null,{"children":[["$","h1",null,{"className":"mb-1 text-xl font-extrabold text-foreground md:text-2xl","children":"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 2"}],["$","p",null,{"className":"mb-4 text-xs text-muted","children":["Kategori:"," ",["$","$L2",null,{"href":"/kategori/din-6923-titanyum-flansli-somun-grade-5","className":"font-semibold text-accent hover:underline","children":"DIN 6923 TİTANYUM FLANŞLI SOMUN GRADE 5"}]]}],["$","$L4",null,{"variants":[{"id":9323,"sku":"INX-00767-10","sizeLabel":"10","price":null,"displayStock":0,"packQty":null,"boxQty":null,"minOrderQty":1},{"id":9324,"sku":"INX-00767-12","sizeLabel":"12","price":null,"displayStock":0,"packQty":null,"boxQty":null,"minOrderQty":1},{"id":9320,"sku":"INX-00767-5","sizeLabel":"5","price":null,"displayStock":0,"packQty":null,"boxQty":null,"minOrderQty":1},{"id":9321,"sku":"INX-00767-6","sizeLabel":"6","price":null,"displayStock":0,"packQty":null,"boxQty":null,"minOrderQty":1},{"id":9322,"sku":"INX-00767-8","sizeLabel":"8","price":null,"displayStock":0,"packQty":null,"boxQty":null,"minOrderQty":1}]}],["$","p",null,{"className":"mt-4 text-[11px] text-muted","children":"Fiyatlar adet başınadır ve KDV hariçtir. Tüm ölçüler milimetre (mm) cinsinden verilmiştir."}]]}]]}],["$","section",null,{"className":"mt-10 grid gap-6 lg:grid-cols-2","children":[["$","div",null,{"className":"rounded-2xl border border-border bg-card p-6","children":[["$","h2",null,{"className":"mb-3 text-base font-bold text-foreground","children":"Ürün Bilgisi"}],["$","div",null,{"className":"prose prose-sm max-w-none text-sm text-muted","dangerouslySetInnerHTML":{"__html":"$5"}}]]}],"$L6"]}],false]}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"LhxH2lVcAMPEUltD-5mIe"}
+6:["$","div",null,{"className":"rounded-2xl border border-border bg-card p-6","children":[["$","h2",null,{"className":"mb-3 text-base font-bold text-foreground","children":"Teknik Özellikler"}],["$","table",null,{"className":"w-full text-sm","children":["$","tbody",null,{"children":[["$","tr","Ürün Kodu",{"className":"border-b border-border last:border-0","children":[["$","td",null,{"className":"py-2 pr-4 text-muted","children":"Ürün Kodu"}],["$","td",null,{"className":"py-2 font-semibold text-foreground","children":"INX-00767"}]]}],["$","tr","DIN Kodu",{"className":"border-b border-border last:border-0","children":[["$","td",null,{"className":"py-2 pr-4 text-muted","children":"DIN Kodu"}],["$","td",null,{"className":"py-2 font-semibold text-foreground","children":"DIN 6923"}]]}],["$","tr","Malzeme Kalitesi",{"className":"border-b border-border last:border-0","children":[["$","td",null,{"className":"py-2 pr-4 text-muted","children":"Malzeme Kalitesi"}],["$","td",null,{"className":"py-2 font-semibold text-foreground","children":"Titanyum"}]]}]]}]}]]}]
+7:["$","script","script-0",{"src":"/noname/_next/static/chunks/28j00bugs_e8v.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null
