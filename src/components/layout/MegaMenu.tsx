@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { NavCategory } from "@/lib/nav-data";
 
 /** Görsel yoksa gösterilen şematik bağlantı elemanı ikonu */
@@ -16,12 +16,22 @@ function PartIcon({ className }: { className?: string }) {
 }
 
 /**
- * Mega menü: masaüstünde hover ile alt kategori paneli,
- * mobilde hamburger + akordeon.
+ * Mega menü (DEMO): veri her sayfaya gömülmek yerine tek seferlik
+ * menu.json'dan tarayıcıda yüklenir (statik çıktı boyutunu ~%80 küçültür).
+ * Masaüstünde hover paneli, mobilde hamburger + akordeon.
  */
-export default function MegaMenu({ categories }: { categories: NavCategory[] }) {
+export default function MegaMenu({ categories: initial }: { categories?: NavCategory[] }) {
+  const [categories, setCategories] = useState<NavCategory[]>(initial ?? []);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openIdx, setOpenIdx] = useState<number | null>(null);
+
+  useEffect(() => {
+    const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "/noname";
+    fetch(`${base}/menu.json`)
+      .then((r) => r.json())
+      .then((data: NavCategory[]) => setCategories(data))
+      .catch(() => {});
+  }, []);
 
   return (
     <nav className="border-b border-border bg-header shadow-sm">

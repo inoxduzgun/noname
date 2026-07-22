@@ -35,3 +35,9 @@ export default async function StaticPageView({
     </div>
   );
 }
+
+/** DEMO: statik üretim */
+export async function generateStaticParams() {
+  const pages = await db.staticPage.findMany({ select: { slug: true } });
+  return pages.map((p) => ({ slug: p.slug }));
+}

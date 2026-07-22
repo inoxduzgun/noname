@@ -5,31 +5,20 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { formatPrice } from "@/lib/format";
-
-interface LiveResult {
-  name: string;
-  slug: string;
-  sku: string;
-  category: string;
-  image: string | null;
-  minPrice: number | null;
-  inStock: boolean;
-}
+import { clientSearch, type ClientDoc } from "@/lib/search/client-search";
 
 /**
- * Akıllı arama kutusu: 200ms debounce ile canlı sonuç dropdown'ı gösterir,
- * Enter ile /arama sayfasına gider.
+ * DEMO sürümü: arama tamamen tarayıcıda çalışır (search-index.json + MiniSearch).
+ * Sunucudaki hard-token zorunlu filtre mantığının aynısı kullanılır.
  */
 export default function SearchBox() {
   const router = useRouter();
   const [q, setQ] = useState("");
-  const [results, setResults] = useState<LiveResult[]>([]);
+  const [results, setResults] = useState<ClientDoc[]>([]);
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const boxRef = useRef<HTMLDivElement>(null);
-  const abortRef = useRef<AbortController | null>(null);
 
-  // Dışarı tıklanınca kapat
   useEffect(() => {
     function onClick(e: MouseEvent) {
       if (boxRef.current && !boxRef.current.contains(e.target as Node)) {
@@ -40,7 +29,6 @@ export default function SearchBox() {
     return () => document.removeEventListener("mousedown", onClick);
   }, []);
 
-  // Debounce'lu canlı arama (tüm state güncellemeleri zaman uyumsuz callback'te)
   useEffect(() => {
     const query = q.trim();
     const t = setTimeout(async () => {
@@ -51,18 +39,10 @@ export default function SearchBox() {
         return;
       }
       setLoading(true);
-      abortRef.current?.abort();
-      const ac = new AbortController();
-      abortRef.current = ac;
       try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(query)}`, {
-          signal: ac.signal,
-        });
-        const data = (await res.json()) as { results: LiveResult[] };
-        setResults(data.results);
+        const r = await clientSearch(query, 8);
+        setResults(r);
         setOpen(true);
-      } catch {
-        /* iptal edildi */
       } finally {
         setLoading(false);
       }
@@ -108,7 +88,6 @@ export default function SearchBox() {
         </button>
       </form>
 
-      {/* Canlı sonuç dropdown */}
       {open && (
         <div className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-border bg-card shadow-xl">
           {results.length === 0 ? (

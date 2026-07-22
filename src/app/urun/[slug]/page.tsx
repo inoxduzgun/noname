@@ -2,7 +2,17 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { db } from "@/lib/db";
 import { getProduct, getSimilarProducts, displayStock } from "@/lib/catalog";
+
+/** DEMO: tüm ürün sayfaları build sırasında statik üretilir */
+export async function generateStaticParams() {
+  const products = await db.product.findMany({
+    where: { isActive: true },
+    select: { slug: true },
+  });
+  return products.map((p) => ({ slug: p.slug }));
+}
 import VariantSelector, {
   type VariantData,
 } from "@/components/product/VariantSelector";

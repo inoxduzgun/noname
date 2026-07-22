@@ -40,7 +40,9 @@ export async function getCategoryPageData(opts: {
   page: number;
   sort: SortKey;
   onlyInStock: boolean;
+  pageSize?: number;
 }) {
+  const pageSize = opts.pageSize ?? PAGE_SIZE;
   const category = await db.category.findUnique({
     where: { slug: opts.slug },
     include: {
@@ -79,8 +81,8 @@ export async function getCategoryPageData(opts: {
     db.product.findMany({
       where,
       orderBy,
-      skip: (opts.page - 1) * PAGE_SIZE,
-      take: PAGE_SIZE,
+      skip: (opts.page - 1) * pageSize,
+      take: pageSize,
       include: {
         images: { orderBy: { sortOrder: "asc" }, take: 1 },
         variants: {

@@ -3,7 +3,6 @@ import Link from "next/link";
 import { db } from "@/lib/db";
 
 export const metadata: Metadata = { title: "Blog" };
-export const dynamic = "force-dynamic";
 
 export default async function BlogListPage() {
   const posts = await db.blogPost.findMany({

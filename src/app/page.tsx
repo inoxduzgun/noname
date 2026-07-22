@@ -5,7 +5,6 @@ import SearchBox from "@/components/layout/SearchBox";
 import ProductCard from "@/components/product/ProductCard";
 import { getShowcase } from "@/lib/catalog";
 
-export const dynamic = "force-dynamic";
 
 const trustCards = [
   {

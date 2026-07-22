@@ -8,9 +8,6 @@ import Header from "@/components/layout/Header";
 import MegaMenu from "@/components/layout/MegaMenu";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
-import { navCategories } from "@/lib/nav-data";
-import { getCategoryTree } from "@/lib/catalog";
-
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin", "latin-ext"],
@@ -24,27 +21,19 @@ export const metadata: Metadata = {
   description: siteConfig.seo.defaultDescription,
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  // Kategori ağacı DB'den; katalog henüz yüklenmediyse statik listeye düş
-  let categories = navCategories;
-  try {
-    const tree = await getCategoryTree();
-    if (tree.length >= 5) categories = tree;
-  } catch {
-    // DB hazır değilse statik menü ile devam et
-  }
-
+  // DEMO: menü verisi sayfalara gömülmez; MegaMenu menu.json'ı tarayıcıda yükler
   return (
     <html lang="tr" className={`${inter.variable} h-full antialiased`} suppressHydrationWarning>
       <body className="flex min-h-full flex-col">
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
           <TopBar />
           <Header />
-          <MegaMenu categories={categories} />
+          <MegaMenu />
           <main className="flex-1">{children}</main>
           <Footer />
           <WhatsAppButton />

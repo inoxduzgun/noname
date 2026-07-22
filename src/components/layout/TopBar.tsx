@@ -3,9 +3,7 @@ import { siteConfig } from "../../../site.config";
 
 const topLinks = [
   { label: "Hakkımızda", href: "/hakkimizda" },
-  { label: "Fiyat Teklifi Al", href: "/fiyat-teklifi" },
-  { label: "Havale Bildirim Formu", href: "/havale-bildirim" },
-  { label: "Kargo Takibi", href: "/kargo-takibi" },
+  { label: "Blog", href: "/blog" },
   { label: "İletişim", href: "/iletisim" },
 ];
 
