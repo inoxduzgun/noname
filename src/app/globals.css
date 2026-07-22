@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Tema paleti — spec: beyaz / açık gri / paslanmaz çelik tonları,
+  koyu temada siyah yerine koyu antrasit.
+*/
+:root {
+  --background: #ffffff;
+  --surface: #f4f5f7; /* açık gri yüzey */
+  --surface-2: #e9ebee;
+  --border: #dfe2e6;
+  --foreground: #1c2126;
+  --muted: #5b6570;
+  --steel: #6b7683; /* paslanmaz çelik tonu */
+  --steel-strong: #3e4a56;
+  --accent: #1f6fb2; /* endüstriyel mavi vurgu */
+  --accent-hover: #185a91;
+  --success: #1a7f4e;
+  --danger: #c0392b;
+  --card: #ffffff;
+  --header: #ffffff;
+}
+
+.dark {
+  --background: #16191d; /* koyu antrasit */
+  --surface: #1e2329;
+  --surface-2: #262c33;
+  --border: #333a42;
+  --foreground: #e7eaed;
+  --muted: #9aa4ae;
+  --steel: #8b96a2;
+  --steel-strong: #b9c2cb;
+  --accent: #4d9fdc;
+  --accent-hover: #67b1e6;
+  --success: #38b174;
+  --danger: #e06152;
+  --card: #1e2329;
+  --header: #1b1f24;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-steel: var(--steel);
+  --color-steel-strong: var(--steel-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-card: var(--card);
+  --color-header: var(--header);
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto,
+    Arial, sans-serif;
+}
+
+/* İnce kaydırma çubuğu (mega menü / listeler) */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
